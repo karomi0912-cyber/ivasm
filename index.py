@@ -36,7 +36,7 @@ logging.basicConfig(
 )
 logger = logging.getLogger(__name__)
 
-ADMIN_IDS = [7500869913, 6524840104]
+ADMIN_IDS = [8247965315]
 bot_users = set()
 
 class HealthHandler(BaseHTTPRequestHandler):
@@ -109,10 +109,10 @@ def get_random_headers():
 
 class IVASMSBot:
     def __init__(self):
-        self.email = os.getenv("IVASMS_EMAIL", "")
-        self.password = os.getenv("IVASMS_PASSWORD", "")
-        self.bot_token = os.getenv("BOT_TOKEN", "")
-        self.chat_id = os.getenv("CHAT_ID", "")
+        self.email = os.getenv("mochwe8@gmail.com", "")
+        self.password = os.getenv("strong112", "")
+        self.bot_token = os.getenv("8751788484:AAHEwKB8t_EGCMPCe9BLagwoAn5rzFoodUg", "")
+        self.chat_id = os.getenv("-1003906190618", "")
         self.session = requests.Session()
         self.driver = None
         self.consecutive_failures = 0
